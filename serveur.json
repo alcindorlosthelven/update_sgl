@@ -1,5 +1,10 @@
 [
   {
+      "label": "DIGNITE",
+      "url": "https://digniteborlette.com/",
+      "api": "https://digniteborlette.com/api/"
+  },
+  {
       "label": "AB",
       "url": "http://asirans.tech/",
       "api": "http://asirans.tech/api/"
@@ -398,11 +403,6 @@
     "label": "RESEZIW",
     "url": "http://reseziw.com/",
     "api": "http://reseziw.com/api/"
-  },
-  {
-    "label": "La professi",
-    "url": "http://laprofessiborlette.com/",
-    "api": "http://laprofessiborlette.com/api/"
   },
   {
       "label": "JUNOT",
