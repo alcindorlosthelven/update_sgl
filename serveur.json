@@ -5,6 +5,11 @@
       "api": "http://digniteborlette.com/api/"
   },
   {
+      "label": "VIVLAVI",
+      "url": "http://vivlavi.net/",
+      "api": "http://vivlavi.net/api/"
+  },
+  {
       "label": "AB",
       "url": "http://asirans.tech/",
       "api": "http://asirans.tech/api/"
