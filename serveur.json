@@ -10,6 +10,11 @@
       "api": "http://vivlavi.net/api/"
   },
   {
+      "label": "MEGALOTTO",
+      "url": "http://megalottohaiti.net/",
+      "api": "http://megalottohaiti.net/api/"
+  },
+  {
       "label": "AB",
       "url": "http://asirans.tech/",
       "api": "http://asirans.tech/api/"
