@@ -30,6 +30,11 @@
       "api": "http://chezpalo.com/api/"
   },
   {
+      "label": "MonBelAnge",
+      "url": "http://monbelange.net/",
+      "api": "http://monbelange.net/api/"
+  },
+  {
       "label": "NOLIMIT",
       "url": "http://nolimite.tech/",
       "api": "http://nolimite.tech/api/"
