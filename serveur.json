@@ -15,6 +15,11 @@
       "api": "http://megalottohaiti.net/api/"
   },
   {
+      "label": "Sansrancune",
+      "url": " http://sansrancune.net/",
+      "api": " http://sansrancune.net/api/"
+  },
+  {
       "label": "AB",
       "url": "http://asirans.tech/",
       "api": "http://asirans.tech/api/"
