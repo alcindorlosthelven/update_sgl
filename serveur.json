@@ -1,4 +1,9 @@
 [
+   {
+      "label": "JMBCENTER",
+      "url": "http://jmbcenter.com/",
+      "api": "http://jmbcenter.com/api/"
+  },
   {
       "label": "DIGNITE",
       "url": "http://digniteborlette.com/",
