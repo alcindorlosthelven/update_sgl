@@ -20,6 +20,16 @@
       "api": " http://sansrancune.net/api/"
   },
   {
+      "label": "FILS_BELANGE",
+      "url": "http://filsbelange.com/",
+      "api": "http://filsbelange.com/api/"
+  },
+  {
+      "label": "AB",
+      "url": "http://saintfleurlotto.com/",
+      "api": "http://saintfleurlotto.com/api/"
+  },
+  {
       "label": "AB",
       "url": "http://asirans.tech/",
       "api": "http://asirans.tech/api/"
