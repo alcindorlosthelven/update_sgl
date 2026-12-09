@@ -1,5 +1,11 @@
 [
-   {
+ {
+      "label": "ONLINE",
+      "url": "http://sglonline.net/",
+      "api": "http://sglonline.net/api/"
+  
+  },
+  {
       "label": "JMBCENTER",
       "url": "http://jmbcenter.com/",
       "api": "http://jmbcenter.com/api/"
